@@ -14,7 +14,7 @@
         <h2>Thông báo</h2>
 
         <form action="xuly.php" method="POST">
-            <p>Msg:</p>
+            <p>Message:</p>
             <textarea name="msg" rows="8" cols="45" required></textarea>
 
             <p>

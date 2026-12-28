@@ -1,11 +1,11 @@
-<?php
+<!-- <?php
     require_once("model/connect.php");
     $prd = 0;
     if (isset($_SESSION['cart']))
     {
         $prd = count($_SESSION['cart']);
     }
-?>
+?> -->
 <!DOCTYPE html>
 <html lang="en">
 
@@ -75,6 +75,7 @@
                                     $sql = "SELECT id,image,name,price FROM products WHERE category_id=3 AND status = 0";
                                     $result = mysqli_query($conn,$sql);
                                     while ($kq = mysqli_fetch_assoc($result)) {
+                                    // While là duyệt hết sản phẩm trong bảng products, mỗi lần duyệt sẽ lấy ra 1 sản phẩm và lưu vào biến $kq
                                         
                                 ?>
                                 <div class="col-md-3 col-sm-6 text-center">
@@ -164,7 +165,8 @@
                                     $sql = "SELECT id,image,name,price FROM products WHERE category_id=2 LIMIT 8";
                                     $result = mysqli_query($conn,$sql);
                                     
-                                    while ($kq = mysqli_fetch_assoc($result)) {
+                                    while ($kq = mysqli_fetch_assoc($result)) { 
+                                    //While là duyệt hết sản phẩm trong bảng products, mỗi lần duyệt sẽ lấy ra 1 sản phẩm và lưu vào biến $kq 
                                         
                                 ?>
                                 <div class="col-md-3 col-sm-6 text-center">

@@ -102,8 +102,11 @@
                         <form role="search" action="search.php" method="POST">
                             <div class="input-group header-search">
                                 <!-- form search -->
-                                <input type="text" maxlength="50" name="search" id="searchs" class="form-control"
-                                    placeholder="Nhập từ khóa..." style="font-size: 14px;">
+                                <!-- <input type="text" maxlength="50" name="search" id="searchs" class="form-control"
+                                    placeholder="Nhập từ khóa..." style="font-size: 14px;"> -->
+                                   <input type="text" maxlength="50" name="search" id="searchs" class="form-control"
+                                        placeholder="Nhập từ khóa..." style="font-size: 14px;"
+                                        value="<?php echo isset($_POST['search']) ? htmlspecialchars($_POST['search']) : ''; ?>">
                                 <span class="input-group-btn">
                                     <button class="btn btn-default btn-search" type="submit"><span
                                             class="fa fa-search"></span></button>
